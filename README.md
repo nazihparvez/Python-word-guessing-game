@@ -4,6 +4,7 @@ Hello, so this second project took more time but i reallyy get the importance of
 In this project, when you run the code, you have started the game!
 
 How to play:
+
 --enter your name
 
 --enter the number of lives you want to give yourself
